@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+service_account*.json
+*_credentials.json
+*_secrets.json
+
+# Jupyter notebook checkpoints (may contain sensitive output)
+.ipynb_checkpoints/
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
